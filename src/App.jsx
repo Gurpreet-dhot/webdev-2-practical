@@ -1,5 +1,5 @@
-import React, { useEffect, useState } from "react";
-import child from "./components/child";
+import { useEffect, useState } from "react";
+import Child from "./components/child";
 
 
 function App() {
