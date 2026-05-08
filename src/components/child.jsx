@@ -1,16 +1,13 @@
 import React from "react";
 
-function child(props){
-
-    return(
-        <div>
-            <h1> child components</h1>
-
-            <p> name:{props.name}</p>
-            <p> age:{props.age}</p>
-
-        </div>
-    )
-
+function Child(props) {
+  return (
+    <div>
+      <h2>Child Component</h2>
+      <p>Name: {props.name}</p>
+      <p>Age: {props.age}</p>
+    </div>
+  );
 }
-export default child
+
+export default Child;

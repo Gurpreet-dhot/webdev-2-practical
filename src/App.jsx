@@ -5,7 +5,7 @@ import child from "./components/child";
 function App() {
   const [users, setUsers] = useState([]);
   const name="gurpreet"
-  const age=20
+  const age=20;
 
   useEffect(() => {
     fetch("https://jsonplaceholder.typicode.com/users")
@@ -16,10 +16,10 @@ function App() {
   return (
     <div>
       <h1> parent component</h1>
-          <child name={name} age={age}></child>
+      <Child name={name} age={age} />
       
 
-      
+
       <h1>User List</h1>
 
       {users.map((user) => (
